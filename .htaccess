@@ -1,0 +1,22 @@
+# Simple .htaccess for Book Review CMS
+
+# Enable URL rewriting
+RewriteEngine On
+
+# Basic security - hide sensitive files
+<Files "*.sql">
+    Order allow,deny
+    Deny from all
+</Files>
+
+<Files ".htaccess">
+    Order allow,deny
+    Deny from all
+</Files>
+
+# Allow access to all other files
+<Files "*">
+    Order allow,deny
+    Allow from all
+</Files>
+
